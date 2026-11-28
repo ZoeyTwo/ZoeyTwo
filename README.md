@@ -124,8 +124,8 @@
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-  <a href="https://github.com/TYZQ/License-plate-positioning-and-detection">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TYZQ&repo=License-plate-positioning-and-detection&theme=radical&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=6C63FF&text_color=c9d1d9&description_lines_count=2" />
+  <a href="https://github.com/TYZQ/BlazePose-Robot-Imitation">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TYZQ&repo=BlazePose-Robot-Imitation&theme=radical&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=6C63FF&text_color=c9d1d9&description_lines_count=2" />
   </a>
 </td>
 <td width="50%" align="center" valign="top">
