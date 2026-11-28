@@ -173,15 +173,6 @@
 
 </div>
 
-<!-- ======================= 成就徽章（Actions 自托管生成，不依赖第三方） ======================= -->
-<div align="center">
-
-<a href="https://github.com/TYZQ">
-  <img src="github-metrics-achievements.svg" alt="Achievements" />
-</a>
-
-</div>
-
 <!-- ======================= 贡献贪吃蛇 ======================= -->
 ## 🐍 Contribution Snake
 
