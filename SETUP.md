@@ -1,7 +1,7 @@
 # 部署说明（5 分钟）
 
 ## 1. 建仓库
-- 新建一个 **public** 仓库，名字必须**和你的用户名一模一样**：仓库名 `TYZQ`。
+- 新建一个 **public** 仓库，名字必须**和你的用户名一模一样**：仓库名 `ZoeyTwo`。
 - GitHub 会自动提示 "You found a secret! ... is a ✨special✨ repository" —— 看到这句就对了。
 - 勾选 "Add a README file" 创建。
 
@@ -9,7 +9,7 @@
 > ```bash
 > cd github-profile
 > git init -b main
-> git remote add origin git@github.com:TYZQ/TYZQ.git
+> git remote add origin git@github.com:ZoeyTwo/ZoeyTwo.git
 > git add .
 > git commit -m "init profile"
 > git push -u origin main
@@ -18,7 +18,7 @@
 ## 2. 已填好的内容
 README 里已经是你的信息，无需再改：
 
-- 用户名 `TYZQ`、仓库 `TYZQ/TYZQ`、贪吃蛇路径
+- 用户名 `ZoeyTwo`、仓库 `ZoeyTwo/ZoeyTwo`、贪吃蛇路径
 - 邮箱 `1180300204@alu.hit.edu.cn`
 - B 站 `https://space.bilibili.com/352315732`
 - 方向：HarmonyOS 底层 C++ / ArkTS 闭源项目；学习中：NLP / DL
