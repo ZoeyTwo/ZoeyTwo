@@ -116,6 +116,42 @@
 
 ---
 
+<!-- ======================= 置顶仓库 ======================= -->
+## 📌 Pinned Repositories
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+  <a href="https://github.com/TYZQ/License-plate-positioning-and-detection">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TYZQ&repo=License-plate-positioning-and-detection&theme=radical&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=6C63FF&text_color=c9d1d9&description_lines_count=2" />
+  </a>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://github.com/TYZQ/Google-Java-Style-Guide-cn">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TYZQ&repo=Google-Java-Style-Guide-cn&theme=radical&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=6C63FF&text_color=c9d1d9&description_lines_count=2" />
+  </a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+  <a href="https://github.com/TYZQ/ujsthesis">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TYZQ&repo=ujsthesis&theme=radical&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=6C63FF&text_color=c9d1d9&description_lines_count=2" />
+  </a>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://github.com/TYZQ?tab=repositories">
+    <img src="https://img.shields.io/badge/%E6%9F%A5%E7%9C%8B%E5%85%A8%E9%83%A8%E4%BB%93%E5%BA%93-1a1b27?style=for-the-badge&logo=github&logoColor=36BCF7" />
+  </a>
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
 <!-- ======================= GitHub 数据 ======================= -->
 ## 📊 GitHub Analytics
 
