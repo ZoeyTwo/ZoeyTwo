@@ -39,4 +39,6 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           filename: github-metrics-stats.svg
           config_timezone: Asia/Shanghai
-          base: header
+          base: header, activity, community
+          base_skip: yes
+          plugin_followup: no
