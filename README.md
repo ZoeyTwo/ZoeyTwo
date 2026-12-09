@@ -59,7 +59,7 @@
 </td>
 <td width="45%" valign="top">
 
-<img src="github-metrics-languages.svg" width="100%" alt="Top languages" />
+<img src="https://raw.githubusercontent.com/ZoeyTwo/ZoeyTwo/main/github-metrics-languages.svg" width="100%" alt="Top languages" />
 
 </td>
 </tr>
@@ -159,7 +159,7 @@
 
 <div align="center">
 
-<img height="170" src="github-metrics-stats.svg" alt="GitHub stats" />
+<img height="170" src="https://raw.githubusercontent.com/ZoeyTwo/ZoeyTwo/main/github-metrics-stats.svg" alt="GitHub stats" />
 <img height="170" src="https://streak-stats.demolab.com?user=ZoeyTwo&theme=radical&hide_border=true&background=0D1117&ring=36BCF7&fire=FF6B6B" />
 
 </div>
@@ -168,7 +168,7 @@
 <div align="center">
 
 <a href="https://github.com/ZoeyTwo">
-  <img src="github-metrics-isocalendar.svg" width="100%" alt="Contribution calendar" />
+  <img src="https://raw.githubusercontent.com/ZoeyTwo/ZoeyTwo/main/github-metrics-isocalendar.svg" width="100%" alt="Contribution calendar" />
 </a>
 
 </div>
