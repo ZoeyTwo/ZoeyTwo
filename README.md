@@ -59,7 +59,7 @@
 </td>
 <td width="45%" valign="top">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZoeyTwo&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0D1117&title_color=36BCF7" width="100%" />
+<img src="github-metrics-languages.svg" width="100%" alt="Top languages" />
 
 </td>
 </tr>
@@ -125,24 +125,24 @@
 <tr>
 <td width="50%" align="center" valign="top">
   <a href="https://github.com/ZoeyTwo/auto_daka">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ZoeyTwo&repo=auto_daka&theme=radical&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=6C63FF&text_color=c9d1d9&description_lines_count=2" />
+    <img src="https://opengraph.githubassets.com/1/ZoeyTwo/auto_daka" alt="auto_daka" />
   </a>
 </td>
 <td width="50%" align="center" valign="top">
   <a href="https://github.com/ZoeyTwo/BlazePose-Robot-Imitation">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ZoeyTwo&repo=BlazePose-Robot-Imitation&theme=radical&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=6C63FF&text_color=c9d1d9&description_lines_count=2" />
+    <img src="https://opengraph.githubassets.com/1/ZoeyTwo/BlazePose-Robot-Imitation" alt="BlazePose-Robot-Imitation" />
   </a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
   <a href="https://github.com/ZoeyTwo/Google-Java-Style-Guide-cn">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ZoeyTwo&repo=Google-Java-Style-Guide-cn&theme=radical&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=6C63FF&text_color=c9d1d9&description_lines_count=2" />
+    <img src="https://opengraph.githubassets.com/1/ZoeyTwo/Google-Java-Style-Guide-cn" alt="Google-Java-Style-Guide-cn" />
   </a>
 </td>
 <td width="50%" align="center" valign="top">
   <a href="https://github.com/ZoeyTwo/ujsthesis">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ZoeyTwo&repo=ujsthesis&theme=radical&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=6C63FF&text_color=c9d1d9&description_lines_count=2" />
+    <img src="https://opengraph.githubassets.com/1/ZoeyTwo/ujsthesis" alt="ujsthesis" />
   </a>
 </td>
 </tr>
@@ -159,7 +159,7 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ZoeyTwo&show_icons=true&include_all_commits=true&count_private=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7" />
+<img height="170" src="github-metrics-stats.svg" alt="GitHub stats" />
 <img height="170" src="https://streak-stats.demolab.com?user=ZoeyTwo&theme=radical&hide_border=true&background=0D1117&ring=36BCF7&fire=FF6B6B" />
 
 </div>
