@@ -32,7 +32,6 @@ jobs:
           plugin_languages_limit: 8
           plugin_languages_colors: github
           plugin_languages_details: percentage
-          plugin_languages_ignored: html, css, javascript, generated
 
       # 账号总览（替代已暂停的 github-readme-stats stats）
       - uses: lowlighter/metrics@latest
