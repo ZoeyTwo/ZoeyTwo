@@ -24,7 +24,7 @@ jobs:
       # 语言占比（替代已暂停的 github-readme-stats top-langs）
       - uses: lowlighter/metrics@latest
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.METRICS_TOKEN }}
           filename: github-metrics-languages.svg
           config_timezone: Asia/Shanghai
           base: ""
@@ -32,6 +32,7 @@ jobs:
           plugin_languages_limit: 8
           plugin_languages_colors: github
           plugin_languages_details: percentage
+          plugin_languages_ignored: html, css, javascript, generated
 
       # 账号总览（替代已暂停的 github-readme-stats stats）
       - uses: lowlighter/metrics@latest
