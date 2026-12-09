@@ -40,5 +40,3 @@ jobs:
           filename: github-metrics-stats.svg
           config_timezone: Asia/Shanghai
           base: header, activity, community
-          base_skip: yes
-          plugin_followup: no
