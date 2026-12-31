@@ -129,8 +129,8 @@
   </a>
 </td>
 <td width="50%" align="center" valign="top">
-  <a href="https://github.com/ZoeyTwo/FlowFree">
-    <img src="https://opengraph.githubassets.com/1/ZoeyTwo/FlowFree" alt="FlowFree" />
+  <a href="https://github.com/ZoeyTwo/carledger">
+    <img src="https://opengraph.githubassets.com/1/ZoeyTwo/carledger" alt="carledger" />
   </a>
 </td>
 </tr>
@@ -141,8 +141,8 @@
   </a>
 </td>
 <td width="50%" align="center" valign="top">
-  <a href="https://github.com/ZoeyTwo/openharmony-contributions">
-    <img src="https://opengraph.githubassets.com/1/ZoeyTwo/openharmony-contributions" alt="openharmony-contributions" />
+  <a href="https://github.com/ZoeyTwo/FlowFree">
+    <img src="https://opengraph.githubassets.com/1/ZoeyTwo/FlowFree" alt="FlowFree" />
   </a>
 </td>
 </tr>
