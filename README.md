@@ -136,13 +136,13 @@
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-  <a href="https://github.com/ZoeyTwo/BlazePose-Robot-Imitation">
-    <img src="https://opengraph.githubassets.com/1/ZoeyTwo/BlazePose-Robot-Imitation" alt="BlazePose-Robot-Imitation" />
+  <a href="https://github.com/ZoeyTwo/FlowFree">
+    <img src="https://opengraph.githubassets.com/1/ZoeyTwo/FlowFree" alt="FlowFree" />
   </a>
 </td>
 <td width="50%" align="center" valign="top">
-  <a href="https://github.com/ZoeyTwo/FlowFree">
-    <img src="https://opengraph.githubassets.com/1/ZoeyTwo/FlowFree" alt="FlowFree" />
+  <a href="https://github.com/ZoeyTwo/BlazePose-Robot-Imitation">
+    <img src="https://opengraph.githubassets.com/1/ZoeyTwo/BlazePose-Robot-Imitation" alt="BlazePose-Robot-Imitation" />
   </a>
 </td>
 </tr>
